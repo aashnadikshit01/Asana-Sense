@@ -1,0 +1,15 @@
+# Auto-generated from pyproject.toml for convenience
+# Install with: pip install -r requirements.txt
+
+nicegui>=1.4.0
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+mediapipe>=0.10.9
+opencv-python>=4.9.0
+numpy>=1.26.0
+pydantic>=2.5.0
+google-genai>=0.2.0
+python-dotenv>=1.0.0
+sqlalchemy>=2.0.25
+aiosqlite>=0.19.0
+pytest>=7.4.0
